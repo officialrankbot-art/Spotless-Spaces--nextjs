@@ -42,12 +42,15 @@ export default function SiteScripts() {
       faqHandlers.push([q, handler]);
     });
 
-    // Analytics: push conversion events to the Google Tag Manager dataLayer.
-    // In GTM, a Custom Event trigger on "generate_lead" or "phone_click" can
-    // send these to GA4 and mark them as key events.
+    // Analytics: send lead events to Google Analytics 4 (gtag is set up in app/layout.js).
+    // generate_lead and phone_click are marked as key events in GA4.
     function trackEvent(event, params = {}) {
-      window.dataLayer = window.dataLayer || [];
-      window.dataLayer.push({ event, ...params });
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', event, params);
+      } else {
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({ event, ...params });
+      }
     }
 
     // Track taps on any phone link (header, footer, sticky bar, pages).
