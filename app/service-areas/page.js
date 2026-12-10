@@ -9,7 +9,7 @@ import { TOWNS, TOWN_ORDER, townSlug, inTown } from "../_areas/content";
 export const metadata = {
   title: "Service Areas: Commercial Cleaning in Montgomery County, PA",
   description:
-    "Commercial cleaning in North Wales, Ambler, Blue Bell, Horsham, Fort Washington, Plymouth Meeting, Gwynedd, Bucks County, and the Main Line, PA.",
+    "Commercial cleaning in North Wales, Lansdale, Ambler, Blue Bell, Horsham, Fort Washington, Plymouth Meeting, King of Prussia, Conshohocken, Bucks County, and the Main Line, PA.",
   alternates: { canonical: "/service-areas" },
 };
 
