@@ -15,6 +15,12 @@ export default function sitemap() {
     { url: `${SITE_URL}/car-dealership-cleaning`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE_URL}/warehouse-cleaning`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE_URL}/retail-cleaning`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${SITE_URL}/property-management-cleaning`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${SITE_URL}/school-cleaning`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${SITE_URL}/church-cleaning`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${SITE_URL}/salon-spa-cleaning`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${SITE_URL}/veterinary-clinic-cleaning`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${SITE_URL}/commercial-cleaning-checklist`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE_URL}/service-areas`, lastModified: now, changeFrequency: "monthly", priority: 0.7 },
     ...TOWN_ORDER.map((k) => ({ url: `${SITE_URL}/${townSlug(k)}`, lastModified: now, changeFrequency: "monthly", priority: 0.7 })),
   ];

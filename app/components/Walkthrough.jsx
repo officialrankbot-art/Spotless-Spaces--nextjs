@@ -40,6 +40,11 @@ export default function Walkthrough() {
                     <option value="Car dealership">Car dealership</option>
                     <option value="Warehouse / light industrial">Warehouse / light industrial</option>
                     <option value="Retail store / showroom">Retail store / showroom</option>
+                    <option value="Multi-tenant / managed building">Multi-tenant / managed building</option>
+                    <option value="School / private academy">School / private academy</option>
+                    <option value="Church / place of worship">Church / place of worship</option>
+                    <option value="Salon / spa / med spa">Salon / spa / med spa</option>
+                    <option value="Veterinary clinic">Veterinary clinic</option>
                     <option value="Other (tell us below)">Other (tell us below)</option>
                   </select>
                 </div>
@@ -96,6 +101,9 @@ export default function Walkthrough() {
               <p style={{color: 'var(--slate)', maxWidth: '400px', margin: '0 auto'}}>A Spotless Spaces coordinator will reach out within 1–2 business days to schedule your walkthrough.</p>
             </div>
           </div>
+          <p style={{textAlign: 'center', fontSize: '.92rem', color: 'var(--slate)', margin: '18px 0 0'}}>
+            Not ready for a walkthrough yet? <a href="/commercial-cleaning-checklist" style={{color: 'var(--sky-600)', fontWeight: 700, textDecoration: 'underline'}}>Get our free commercial cleaning checklist</a>.
+          </p>
         </div>
       </div>
     </section>

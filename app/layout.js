@@ -2,6 +2,10 @@ import "./globals.css";
 
 const siteUrl = "https://spotlessspaces-cleaning.com";
 
+// Google Analytics 4 measurement ID. Lead events (generate_lead, phone_click)
+// are sent from app/components/SiteScripts.jsx.
+const GA_ID = "G-WLYR8EETZ9";
+
 export const metadata = {
   metadataBase: new URL(siteUrl),
   title: {
@@ -121,6 +125,11 @@ const jsonLd = {
       ["Car dealership cleaning", "/car-dealership-cleaning"],
       ["Warehouse and light industrial cleaning", "/warehouse-cleaning"],
       ["Retail store and showroom cleaning", "/retail-cleaning"],
+      ["Property management and multi-tenant building cleaning", "/property-management-cleaning"],
+      ["School and private academy cleaning", "/school-cleaning"],
+      ["Church and place of worship cleaning", "/church-cleaning"],
+      ["Salon, spa, and med spa cleaning", "/salon-spa-cleaning"],
+      ["Veterinary clinic cleaning", "/veterinary-clinic-cleaning"],
       ["Residential cleaning", "/#residential"],
     ].map(([name, path]) => ({
       "@type": "Offer",
@@ -141,13 +150,14 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <head>
-        {/* Google tag (Google Analytics) */}
-        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T9R8NSDH"></script>
+        {/* Google tag (Google Analytics 4), owned by info@spotlessspaces-cleaning.com */}
+        <script async src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`}></script>
         <script
           dangerouslySetInnerHTML={{
             __html: `window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());`,
+gtag('js', new Date());
+gtag('config', '${GA_ID}');`,
           }}
         />
         <link rel="preconnect" href="https://fonts.googleapis.com" />

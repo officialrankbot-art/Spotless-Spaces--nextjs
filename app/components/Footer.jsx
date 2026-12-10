@@ -19,6 +19,12 @@ export default function Footer() {
               <li><a href="/car-dealership-cleaning">Car Dealerships</a></li>
               <li><a href="/warehouse-cleaning">Warehouses</a></li>
               <li><a href="/retail-cleaning">Retail Stores</a></li>
+              <li><a href="/property-management-cleaning">Property Managers</a></li>
+              <li><a href="/school-cleaning">Schools</a></li>
+              <li><a href="/church-cleaning">Churches</a></li>
+              <li><a href="/salon-spa-cleaning">Salons &amp; Spas</a></li>
+              <li><a href="/veterinary-clinic-cleaning">Veterinary Clinics</a></li>
+              <li><a href="/commercial-cleaning-checklist">Free Cleaning Checklist</a></li>
               <li><a href="/#residential">Residential Cleaning</a></li>
               <li><a href="/#walkthrough">Free Walkthrough</a></li>
               <li><a href="/#faq">FAQ</a></li>

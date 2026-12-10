@@ -42,12 +42,15 @@ export default function SiteScripts() {
       faqHandlers.push([q, handler]);
     });
 
-    // Analytics: push conversion events to the Google Tag Manager dataLayer.
-    // In GTM, a Custom Event trigger on "generate_lead" or "phone_click" can
-    // send these to GA4 and mark them as key events.
+    // Analytics: send lead events to Google Analytics 4 (gtag is set up in app/layout.js).
+    // generate_lead and phone_click are marked as key events in GA4.
     function trackEvent(event, params = {}) {
-      window.dataLayer = window.dataLayer || [];
-      window.dataLayer.push({ event, ...params });
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', event, params);
+      } else {
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({ event, ...params });
+      }
     }
 
     // Track taps on any phone link (header, footer, sticky bar, pages).
@@ -70,7 +73,7 @@ export default function SiteScripts() {
       });
     }
     // Belt-and-suspenders: never let either form actually navigate the page
-    ['residential-form-tag', 'walkthrough-form-tag'].forEach((id) => {
+    ['residential-form-tag', 'walkthrough-form-tag', 'checklist-form-tag'].forEach((id) => {
       const el = document.getElementById(id);
       if (el) el.addEventListener('submit', (e) => e.preventDefault());
     });
@@ -147,6 +150,38 @@ export default function SiteScripts() {
     };
     if (walkthroughBtn) walkthroughBtn.addEventListener('click', onWalkthroughSubmit);
 
+    // Commercial checklist download (lead magnet)
+    const checklistBtn = document.getElementById('checklist-submit');
+    const onChecklistSubmit = () => {
+      const form = document.getElementById('checklist-form-tag');
+      const error = document.getElementById('checklist-error');
+      if (!form.checkValidity()) {
+        error.textContent = 'Please add your name and email to get the checklist.';
+        error.style.display = 'block';
+        form.reportValidity();
+        return;
+      }
+      error.style.display = 'none';
+      const name = document.getElementById('c-name').value.trim().split(' ')[0];
+      checklistBtn.disabled = true;
+      submitToNetlify(form)
+        .then((res) => {
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          trackEvent('generate_lead', { form_name: 'checklist-download' });
+        })
+        .catch((err) => {
+          // Still give them the checklist; just log the failure.
+          console.error('Checklist form submission failed:', err);
+        })
+        .finally(() => {
+          checklistBtn.disabled = false;
+          document.getElementById('checklist-confirm-name').textContent = name ? `, ${name}` : '';
+          document.getElementById('checklist-form').style.display = 'none';
+          document.getElementById('checklist-confirm').style.display = 'block';
+        });
+    };
+    if (checklistBtn) checklistBtn.addEventListener('click', onChecklistSubmit);
+
     // Mobile menu toggle
     const menuBtn = document.getElementById('menu-toggle');
     const menu = document.getElementById('mobile-menu');
@@ -180,6 +215,7 @@ export default function SiteScripts() {
       faqHandlers.forEach(([q, handler]) => q.removeEventListener('click', handler));
       if (residentialBtn) residentialBtn.removeEventListener('click', onResidentialSubmit);
       if (walkthroughBtn) walkthroughBtn.removeEventListener('click', onWalkthroughSubmit);
+      if (checklistBtn) checklistBtn.removeEventListener('click', onChecklistSubmit);
       if (menuBtn && onMenuToggle) menuBtn.removeEventListener('click', onMenuToggle);
       menuLinkHandlers.forEach(([a, handler]) => a.removeEventListener('click', handler));
     };

@@ -53,6 +53,11 @@ export const INDUSTRIES = {
       { title: "Medical & dental offices", text: "Waiting rooms, exam rooms, operatories, and restrooms cleaned and disinfected on your schedule.", href: "/medical-office-cleaning" },
       { title: "Optometry & eye care practices", text: "Front desks, frame displays, glass, exam rooms, and high-touch surfaces kept spotless.", href: "/optometry-office-cleaning" },
       { title: "Gyms & fitness centers", text: "Workout floors, locker rooms, showers, and restrooms cleaned and sanitized around your class schedule.", href: "/gym-cleaning" },
+      { title: "Property managers & multi-tenant buildings", text: "Lobbies, corridors, elevators, shared restrooms, and tenant suites under one contract.", href: "/property-management-cleaning" },
+      { title: "Schools & private academies", text: "Classrooms, restrooms, cafeterias, and gyms cleaned after dismissal.", href: "/school-cleaning" },
+      { title: "Churches & places of worship", text: "Sanctuaries, fellowship halls, classrooms, and restrooms cleaned around your services.", href: "/church-cleaning" },
+      { title: "Salons, spas & med spas", text: "Reception, stations, treatment rooms, and restrooms cleaned after your last client.", href: "/salon-spa-cleaning" },
+      { title: "Veterinary clinics", text: "Lobbies, exam rooms, restrooms, and floors cleaned after hours.", href: "/veterinary-clinic-cleaning" },
     ],
     faqs: [
       { q: "How do you price commercial cleaning?", a: "Pricing is based on square footage, how often you need service, the type of facility, and the scope of work. We start with a free walkthrough (on-site or virtual) and give you a written quote with a clear checklist, so you know exactly what's included." },
@@ -353,6 +358,190 @@ export const INDUSTRIES = {
       { q: "How much does office cleaning cost?", a: "It depends on square footage, how often you need service, and the scope of work. We start with a free walkthrough and send a written quote with a clear checklist." },
     ],
   },
+  property: {
+    slug: "property-management-cleaning",
+    navLabel: "Property Management & Multi-Tenant Buildings",
+    serviceType: "Property management and multi-tenant building cleaning",
+    metaTitle: "Commercial Building Cleaning for Property Managers in Montgomery County, PA",
+    metaDescription:
+      "Janitorial cleaning for property managers and multi-tenant office buildings in Montgomery County, PA. Common areas, restrooms, tenant suites. Free walkthrough.",
+    eyebrow: "Property Managers & Multi-Tenant Buildings",
+    h1: "Janitorial Services for Property Managers & Multi-Tenant Buildings",
+    intro:
+      "Your tenants notice the lobby, the restrooms, and the hallways every day. We keep common areas and tenant suites clean on a set schedule, follow a written scope for each building, and give you one account manager who responds, so cleaning is one less thing your tenants call you about.",
+    highlights: [
+      { title: "One contract, every building", text: "Cover several properties under one agreement, with one invoice and the same standard at each site." },
+      { title: "Common areas & tenant suites", text: "Clean lobbies, corridors, elevators, and shared restrooms, and add individual tenant suites as needed." },
+      { title: "Certificate of insurance", text: "We're licensed and insured, and we can name you, the owner, or the landlord as additional insured." },
+      { title: "Written scope per building", text: "Each property gets its own checklist, so expectations are clear for you and your tenants." },
+      { title: "After-hours & weekends", text: "We work around tenant hours so cleaning doesn't disrupt the businesses in your building." },
+      { title: "Quick response", text: "One point of contact who picks up the phone when a tenant has a request or something needs attention." },
+    ],
+    sectionsTitle: "What we clean in your buildings",
+    sections: [
+      { title: "Lobbies & entrances", text: "Entry glass, directories, seating, mats, and floors kept clean for tenants and visitors." },
+      { title: "Corridors & elevators", text: "Hallway floors, elevator cabs, doors, and high-touch points cleaned every visit." },
+      { title: "Shared restrooms", text: "Toilets, sinks, fixtures, mirrors, and floors cleaned and disinfected, with optional supply restocking." },
+      { title: "Stairwells & common rooms", text: "Stairwells, shared kitchens, and conference rooms kept clean and reset." },
+      { title: "Tenant suites", text: "Add office cleaning for individual tenants, billed through you or directly, whichever you prefer." },
+      { title: "Move-out & turnover cleans", text: "Vacant suites cleaned and ready to show between tenants." },
+    ],
+    faqs: [
+      { q: "Can you service more than one of our properties?", a: "Yes. We can cover multiple buildings under one agreement, with one point of contact, one invoice, and a written scope for each site." },
+      { q: "Do you clean individual tenant suites?", a: "Yes. We can clean common areas only, or add tenant suites. Suites can be billed through property management or directly to the tenant." },
+      { q: "Can you name us as additional insured?", a: "Yes. We're licensed and insured and can provide a certificate of insurance naming the property manager, owner, or landlord as additional insured." },
+      { q: "Do you clean vacant suites between tenants?", a: "Yes. We do turnover cleans so vacant suites are ready to show or hand over." },
+      { q: "How is building cleaning priced?", a: "Pricing depends on square footage, the areas included, and how often you need service. We start with a free walkthrough of each property and send a written quote." },
+    ],
+  },
+
+  school: {
+    slug: "school-cleaning",
+    navLabel: "School Cleaning",
+    serviceType: "School and private academy cleaning",
+    metaTitle: "School & Private Academy Cleaning in Montgomery County, PA",
+    metaDescription:
+      "Cleaning for private schools, academies, and learning centers in Montgomery County, PA. Classrooms, restrooms, gyms, cafeterias, after hours. Free walkthrough.",
+    eyebrow: "School & Academy Cleaning",
+    h1: "School & Private Academy Cleaning in Montgomery County, PA",
+    intro:
+      "Classrooms, restrooms, and cafeterias see heavy use every day. We clean private schools, academies, and learning centers after students leave, following a written checklist for each room type, so your building is ready for the next school day.",
+    highlights: [
+      { title: "After-school service", text: "We clean after dismissal and activities, so there's no overlap with students or staff." },
+      { title: "High-touch disinfecting", text: "Desks, door handles, railings, light switches, water fountains, and restroom fixtures get attention every visit." },
+      { title: "Background checks on request", text: "If your school requires it, we can provide background checks for the team assigned to your building." },
+      { title: "The same team every visit", text: "Whenever possible, the same crew services your school, so they learn your building and routines." },
+      { title: "Breaks & summer deep cleans", text: "Scheduled top-to-bottom cleans over winter break and summer to reset the whole building." },
+      { title: "Licensed & insured", text: "Certificate of insurance available before we start." },
+    ],
+    sectionsTitle: "What we clean at your school",
+    sections: [
+      { title: "Classrooms", text: "Desks, tables, chairs, counters, and floors cleaned; trash emptied; whiteboards cleaned on request." },
+      { title: "Restrooms", text: "Toilets, sinks, fixtures, partitions, and floors cleaned and disinfected, with optional supply restocking." },
+      { title: "Cafeterias & kitchens", text: "Tables, seating, counters, and floors cleaned after lunch service." },
+      { title: "Gyms & common areas", text: "Gym floors, locker rooms, hallways, and entryways kept clean." },
+      { title: "Offices & staff rooms", text: "Front office, faculty lounge, and administrative spaces cleaned." },
+      { title: "Floor care", text: "Hard floors swept and mopped, carpets vacuumed, with periodic deep floor care during breaks." },
+    ],
+    faqs: [
+      { q: "Do you clean during the school day?", a: "Most schools are cleaned in the evening after students and staff leave. If you need daytime coverage for restrooms or common areas, we can discuss it during your walkthrough." },
+      { q: "Can you provide background checks?", a: "Yes. If your school requires it, we can provide background checks for the team assigned to your building." },
+      { q: "Do you do deep cleans over school breaks?", a: "Yes. We can schedule top-to-bottom cleans over winter break, spring break, or summer." },
+      { q: "Are you insured?", a: "Yes. We're licensed and insured and can provide a certificate of insurance before we start." },
+      { q: "How is school cleaning priced?", a: "Pricing depends on square footage, the number of rooms, and how often you need service. We start with a free walkthrough and send a written quote." },
+    ],
+  },
+
+  church: {
+    slug: "church-cleaning",
+    navLabel: "Church Cleaning",
+    serviceType: "Church and place of worship cleaning",
+    metaTitle: "Church & Place of Worship Cleaning in Montgomery County, PA",
+    metaDescription:
+      "Church, synagogue, and place of worship cleaning in Montgomery County, PA. Sanctuaries, fellowship halls, classrooms, restrooms. Scheduled around services.",
+    eyebrow: "Church & Place of Worship Cleaning",
+    h1: "Church & Place of Worship Cleaning in Montgomery County, PA",
+    intro:
+      "Your building welcomes your congregation, visitors, and community groups all week. We clean sanctuaries, fellowship halls, classrooms, and restrooms around your services and events, so your space is ready every time the doors open.",
+    highlights: [
+      { title: "Scheduled around services", text: "We clean before weekend services and after midweek events, on the schedule that fits your calendar." },
+      { title: "Event & holiday cleans", text: "Extra cleaning before and after weddings, funerals, holidays, and community events." },
+      { title: "Respectful of your space", text: "We take care around altars, sacred objects, and furnishings, and follow any instructions you give us." },
+      { title: "The same team every visit", text: "Whenever possible, the same crew cleans your building, so they learn your space and you know who has your keys." },
+      { title: "Licensed & insured", text: "Certificate of insurance available, with background checks on request." },
+      { title: "Clear, fixed pricing", text: "A written scope and price, so you know exactly what's included each month." },
+    ],
+    sectionsTitle: "What we clean at your church",
+    sections: [
+      { title: "Sanctuary", text: "Pews or seating, floors, entry doors, glass, and high-touch surfaces cleaned." },
+      { title: "Fellowship hall & kitchen", text: "Tables, chairs, counters, sinks, and floors cleaned after gatherings." },
+      { title: "Classrooms & nursery", text: "Tables, chairs, surfaces, and floors cleaned for children's ministry and classes." },
+      { title: "Restrooms", text: "Toilets, sinks, fixtures, mirrors, and floors cleaned and disinfected, with optional supply restocking." },
+      { title: "Offices & entryways", text: "Church offices, lobbies, and vestibules kept welcoming." },
+      { title: "Floor care", text: "Carpets vacuumed and hard floors mopped, with periodic deep floor care." },
+    ],
+    faqs: [
+      { q: "Can you clean before Sunday services?", a: "Yes. We schedule around your services and events, often on Friday or Saturday, so the building is ready for worship." },
+      { q: "Do you clean after weddings, funerals, or events?", a: "Yes. We can add one-time cleans before or after special events, in addition to your regular schedule." },
+      { q: "Do you clean synagogues, mosques, and other places of worship?", a: "Yes. We clean all types of places of worship and follow any guidelines you have for your space." },
+      { q: "Are you insured?", a: "Yes. We're licensed and insured and can provide a certificate of insurance before we start." },
+      { q: "How is church cleaning priced?", a: "Pricing depends on the size of your building, the areas included, and how often you need service. We start with a free walkthrough and send a written quote." },
+    ],
+  },
+
+  salon: {
+    slug: "salon-spa-cleaning",
+    navLabel: "Salon & Spa Cleaning",
+    serviceType: "Salon, spa, and med spa cleaning",
+    metaTitle: "Salon, Spa & Med Spa Cleaning in Montgomery County, PA",
+    metaDescription:
+      "Commercial cleaning for hair salons, day spas, and med spas in Montgomery County, PA. Stations, treatment rooms, restrooms, after hours. Free walkthrough.",
+    eyebrow: "Salon, Spa & Med Spa Cleaning",
+    h1: "Salon, Spa & Med Spa Cleaning in Montgomery County, PA",
+    intro:
+      "Your clients expect a calm, spotless space from the moment they walk in. We clean salons, day spas, and med spas after hours, from the reception area to treatment rooms and restrooms, so your team can focus on clients.",
+    highlights: [
+      { title: "After-hours service", text: "We clean after your last appointment, so there's no disruption to clients or staff." },
+      { title: "High-touch disinfecting", text: "Front desks, door handles, chairs, retail displays, and restroom fixtures get attention every visit." },
+      { title: "Your protocols, followed", text: "Tell us your sanitation requirements during the walkthrough, and we build them into your checklist." },
+      { title: "The same team every visit", text: "Whenever possible, the same crew cleans your space, so they learn your layout and you know who has your keys." },
+      { title: "Licensed & insured", text: "Certificate of insurance on request, with background checks available if you need them." },
+      { title: "Multi-location businesses", text: "One agreement, one invoice, and the same checklist at every location." },
+    ],
+    sectionsTitle: "What we clean at your salon or spa",
+    sections: [
+      { title: "Reception & retail area", text: "Front desk, seating, retail shelves, glass, and floors kept client-ready." },
+      { title: "Stations & shampoo areas", text: "Floors, counters, mirrors, and sinks cleaned. Your team handles tools and implements." },
+      { title: "Treatment rooms", text: "Floors, counters, cabinet fronts, and high-touch surfaces cleaned and disinfected. We leave clinical equipment, sharps, and medical waste to your staff." },
+      { title: "Restrooms & changing rooms", text: "Toilets, sinks, fixtures, mirrors, and floors cleaned and disinfected, with optional supply restocking." },
+      { title: "Break rooms & laundry areas", text: "Staff kitchens, counters, and floors cleaned." },
+      { title: "Floor care", text: "Hard floors swept and mopped every visit to remove hair and product residue, with periodic deep cleaning." },
+    ],
+    faqs: [
+      { q: "Do you clean after the salon closes?", a: "Yes. We clean after your last appointment so your space is ready when you open." },
+      { q: "Do you clean med spa treatment rooms?", a: "We clean and disinfect floors, counters, and high-touch surfaces in treatment rooms. Clinical equipment, sharps, and medical waste stay with your staff." },
+      { q: "Do you sanitize tools or stations?", a: "We clean floors, counters, mirrors, and sinks. Disinfecting tools and implements stays with your licensed staff, as required by your state board." },
+      { q: "Are you insured?", a: "Yes. We're licensed and insured and can provide a certificate of insurance before we start." },
+      { q: "How is salon and spa cleaning priced?", a: "Pricing depends on square footage, the areas included, and how often you need service. We start with a free walkthrough and send a written quote." },
+    ],
+  },
+
+  vet: {
+    slug: "veterinary-clinic-cleaning",
+    navLabel: "Veterinary Clinic Cleaning",
+    serviceType: "Veterinary clinic and animal hospital cleaning",
+    metaTitle: "Veterinary Clinic & Animal Hospital Cleaning in Montgomery County, PA",
+    metaDescription:
+      "Veterinary clinic and animal hospital cleaning in Montgomery County, PA. Lobbies, exam rooms, restrooms, odor control, after hours. Free walkthrough.",
+    eyebrow: "Veterinary Clinic Cleaning",
+    h1: "Veterinary Clinic & Animal Hospital Cleaning in Montgomery County, PA",
+    intro:
+      "Pet owners notice a clean, fresh-smelling lobby right away. We clean veterinary clinics and animal hospitals after hours, including waiting rooms, exam rooms, and restrooms, following a written checklist so your practice is ready for the first appointment.",
+    highlights: [
+      { title: "After-hours service", text: "We clean after your last appointment, so there's no disruption to patients, clients, or staff." },
+      { title: "Odor-focused cleaning", text: "Floors and high-traffic areas get attention every visit to help keep your lobby and exam rooms fresh." },
+      { title: "Your protocols, followed", text: "Tell us your disinfection products and requirements during the walkthrough, and we build them into your checklist." },
+      { title: "The same team every visit", text: "Whenever possible, the same crew cleans your clinic, so they learn your layout and you know who has your keys." },
+      { title: "Licensed & insured", text: "Certificate of insurance on request, with background checks available if you need them." },
+      { title: "Multi-location practices", text: "One agreement, one invoice, and the same checklist at every clinic." },
+    ],
+    sectionsTitle: "What we clean at your clinic",
+    sections: [
+      { title: "Lobby & reception", text: "Seating, counters, glass, retail displays, and floors cleaned so the first impression is a good one." },
+      { title: "Exam rooms", text: "Floors, counters, cabinet fronts, and high-touch surfaces cleaned and disinfected. We leave clinical equipment, sharps, and medical waste to your staff." },
+      { title: "Restrooms", text: "Toilets, sinks, fixtures, mirrors, and floors cleaned and disinfected, with optional supply restocking." },
+      { title: "Hallways & treatment-area floors", text: "Hard floors swept and mopped with the disinfectant you specify." },
+      { title: "Staff areas & offices", text: "Break rooms, offices, and front-desk areas kept clean for your team." },
+      { title: "Periodic deep cleans", text: "Scheduled top-to-bottom resets for floors, walls, and baseboards." },
+    ],
+    faqs: [
+      { q: "Do you clean animal kennels or runs?", a: "Our standard scope covers lobbies, exam rooms, restrooms, offices, and floors. Kennel and run cleaning is usually handled by clinic staff; we can discuss your needs during the walkthrough." },
+      { q: "Can you use our clinic's disinfectant?", a: "Yes. We can use the products your practice specifies and follow their contact times." },
+      { q: "Do you handle medical waste?", a: "No. Clinical equipment, sharps, and medical waste stay with your staff and your waste provider." },
+      { q: "Are you insured?", a: "Yes. We're licensed and insured and can provide a certificate of insurance before we start." },
+      { q: "How is veterinary clinic cleaning priced?", a: "Pricing depends on square footage, the areas included, and how often you need service. We start with a free walkthrough and send a written quote." },
+    ],
+  },
 };
 
-export const INDUSTRY_ORDER = ["commercial", "office", "medical", "eyecare", "fitness", "daycare", "dealership", "warehouse", "retail"];
+export const INDUSTRY_ORDER = ["commercial", "office", "medical", "eyecare", "fitness", "daycare", "dealership", "warehouse", "retail", "property", "school", "church", "salon", "vet"];
