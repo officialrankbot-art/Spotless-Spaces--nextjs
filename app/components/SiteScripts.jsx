@@ -42,6 +42,21 @@ export default function SiteScripts() {
       faqHandlers.push([q, handler]);
     });
 
+    // Analytics: push conversion events to the Google Tag Manager dataLayer.
+    // In GTM, a Custom Event trigger on "generate_lead" or "phone_click" can
+    // send these to GA4 and mark them as key events.
+    function trackEvent(event, params = {}) {
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({ event, ...params });
+    }
+
+    // Track taps on any phone link (header, footer, sticky bar, pages).
+    const onPhoneClick = (e) => {
+      const link = e.target.closest && e.target.closest('a[href^="tel:"]');
+      if (link) trackEvent('phone_click', { link_location: link.dataset.location || 'page' });
+    };
+    document.addEventListener('click', onPhoneClick);
+
     // Shared helper: submit a Netlify-detected form via fetch (no page reload).
     // Must POST to the static detection file itself (not "/") under the
     // Next.js Runtime — see public/__forms.html and the migration notes there.
@@ -66,6 +81,7 @@ export default function SiteScripts() {
       const form = document.getElementById('residential-form-tag');
       const error = document.getElementById('residential-error');
       if (!form.checkValidity()) {
+        error.textContent = 'Please fill in your name, phone number, and address or zip code.';
         error.style.display = 'block';
         form.reportValidity();
         return;
@@ -74,12 +90,20 @@ export default function SiteScripts() {
       const name = document.getElementById('r-name').value.trim().split(' ')[0];
       residentialBtn.disabled = true;
       submitToNetlify(form)
-        .catch((err) => console.error('Residential form submission failed:', err))
-        .finally(() => {
-          residentialBtn.disabled = false;
+        .then((res) => {
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          trackEvent('generate_lead', { form_name: 'residential-lead' });
           document.getElementById('residential-confirm-name').textContent = name ? `, ${name}` : '';
           document.getElementById('residential-form').style.display = 'none';
           document.getElementById('residential-confirm').style.display = 'block';
+        })
+        .catch((err) => {
+          console.error('Residential form submission failed:', err);
+          error.textContent = "Sorry, that didn't go through. Please try again, or call us at 267-662-1878.";
+          error.style.display = 'block';
+        })
+        .finally(() => {
+          residentialBtn.disabled = false;
         });
     };
     if (residentialBtn) residentialBtn.addEventListener('click', onResidentialSubmit);
@@ -87,16 +111,38 @@ export default function SiteScripts() {
     // Commercial walkthrough request form
     const walkthroughBtn = document.getElementById('walkthrough-submit');
     const onWalkthroughSubmit = () => {
-      const name = document.getElementById('w-name').value.trim().split(' ')[0];
       const walkthroughForm = document.getElementById('walkthrough-form-tag');
+      const error = document.getElementById('walkthrough-error');
+      // Name and a way to reach them are required; without them the lead is lost.
+      if (!walkthroughForm.checkValidity()) {
+        if (error) {
+          error.textContent = 'Please add your name and a phone number or email so we can reach you.';
+          error.style.display = 'block';
+        }
+        walkthroughForm.reportValidity();
+        return;
+      }
+      if (error) error.style.display = 'none';
+      const name = document.getElementById('w-name').value.trim().split(' ')[0];
       walkthroughBtn.disabled = true;
       submitToNetlify(walkthroughForm)
-        .catch((err) => console.error('Walkthrough form submission failed:', err))
-        .finally(() => {
-          walkthroughBtn.disabled = false;
+        .then((res) => {
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          trackEvent('generate_lead', { form_name: 'commercial-walkthrough' });
           document.getElementById('walkthrough-confirm-name').textContent = name ? `, ${name}` : '';
           document.getElementById('walkthrough-form').style.display = 'none';
           document.getElementById('walkthrough-confirm').style.display = 'block';
+        })
+        .catch((err) => {
+          // Don't pretend it worked: tell them, and give them a way to reach us.
+          console.error('Walkthrough form submission failed:', err);
+          if (error) {
+            error.textContent = "Sorry, that didn't go through. Please try again, or call us at 267-662-1878.";
+            error.style.display = 'block';
+          }
+        })
+        .finally(() => {
+          walkthroughBtn.disabled = false;
         });
     };
     if (walkthroughBtn) walkthroughBtn.addEventListener('click', onWalkthroughSubmit);
@@ -130,6 +176,7 @@ export default function SiteScripts() {
     // Cleanup on unmount
     return () => {
       io.disconnect();
+      document.removeEventListener('click', onPhoneClick);
       faqHandlers.forEach(([q, handler]) => q.removeEventListener('click', handler));
       if (residentialBtn) residentialBtn.removeEventListener('click', onResidentialSubmit);
       if (walkthroughBtn) walkthroughBtn.removeEventListener('click', onWalkthroughSubmit);

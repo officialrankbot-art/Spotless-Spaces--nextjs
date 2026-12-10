@@ -51,6 +51,10 @@ export default function Footer() {
               <li><a href="/commercial-cleaning-horsham-pa">Horsham</a></li>
               <li><a href="/commercial-cleaning-plymouth-meeting-pa">Plymouth Meeting</a></li>
               <li><a href="/commercial-cleaning-fort-washington-pa">Fort Washington</a></li>
+              <li><a href="/commercial-cleaning-lansdale-pa">Lansdale</a></li>
+              <li><a href="/commercial-cleaning-montgomeryville-pa">Montgomeryville</a></li>
+              <li><a href="/commercial-cleaning-king-of-prussia-pa">King of Prussia</a></li>
+              <li><a href="/commercial-cleaning-conshohocken-pa">Conshohocken</a></li>
               <li><a href="/commercial-cleaning-main-line-pa">The Main Line</a></li>
               <li>Montgomery County</li>
               <li><a href="/commercial-cleaning-bucks-county-pa">Bucks County &amp; Surrounding Areas</a></li>
@@ -62,6 +66,11 @@ export default function Footer() {
           <span>© 2026 Spotless Spaces. All rights reserved.</span>
           <span>Licensed &amp; Insured</span>
         </div>
+      </div>
+      {/* Sticky call / walkthrough bar, shown on phones only (see globals.css). */}
+      <div className="mobile-cta" aria-label="Contact Spotless Spaces">
+        <a href="tel:+12676621878" className="mobile-cta-call" data-location="sticky_bar">Call</a>
+        <a href="/#walkthrough" className="mobile-cta-book">Free Walkthrough</a>
       </div>
     </footer>
   );

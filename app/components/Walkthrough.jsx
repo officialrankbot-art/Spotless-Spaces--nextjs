@@ -18,10 +18,10 @@ export default function Walkthrough() {
                 </div>
                 <div className="qb-row2">
                   <div className="qb-field"><label>Business name</label><input type="text" name="business" id="w-business" placeholder="Acme Offices LLC"/></div>
-                  <div className="qb-field"><label>Contact name</label><input type="text" name="name" id="w-name" placeholder="Jamie Rivera"/></div>
+                  <div className="qb-field"><label htmlFor="w-name">Your name *</label><input type="text" name="name" id="w-name" placeholder="Jamie Rivera" required autoComplete="name"/></div>
                 </div>
                 <div className="qb-row2">
-                  <div className="qb-field"><label>Phone or email</label><input type="text" name="contact" id="w-contact" placeholder="(555) 555-0100"/></div>
+                  <div className="qb-field"><label htmlFor="w-contact">Phone or email *</label><input type="text" name="contact" id="w-contact" placeholder="(555) 555-0100" required/></div>
                   <div className="qb-field"><label>Approx. square footage</label><input type="text" name="sqft" id="w-sqft" placeholder="e.g. 4,500 sq ft"/></div>
                 </div>
                 <div className="qb-row2">
@@ -85,8 +85,9 @@ export default function Walkthrough() {
                   <label htmlFor="w-notes">Specific cleaning requirements or preferences</label>
                   <textarea name="notes" id="w-notes" rows="3" placeholder="Hours of operation, areas to focus on, products to use or avoid, access or alarm details, etc." style={{width: '100%', padding: '13px 16px', borderRadius: '14px', border: '1.5px solid var(--line)', fontFamily: 'Nunito,sans-serif', fontSize: '.95rem', resize: 'vertical'}}></textarea>
                 </div>
+                <p id="walkthrough-error" role="alert" style={{display: 'none', color: '#b42318', fontSize: '.9rem', fontWeight: 700, margin: '0 0 10px'}}></p>
                 <button type="button" className="btn btn-navy" id="walkthrough-submit" style={{width: '100%', marginTop: '6px'}}>Request Walkthrough</button>
-                <p style={{textAlign: 'center', fontSize: '.9rem', color: 'var(--slate)', margin: '12px 0 0'}}>Free, no obligation. We&apos;ll reply within 1–2 business days.</p>
+                <p style={{textAlign: 'center', fontSize: '.9rem', color: 'var(--slate)', margin: '12px 0 0'}}>Only your name and a phone number or email are required. Free, no obligation. We&apos;ll reply within 1–2 business days.</p>
               </form>
             </div>
             <div id="walkthrough-confirm" style={{display: 'none', textAlign: 'center', padding: '20px 0'}}>

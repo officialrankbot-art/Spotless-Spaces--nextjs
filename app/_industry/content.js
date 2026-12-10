@@ -15,6 +15,10 @@ export const AREAS = [
   "Gwynedd",
   "Horsham",
   "Plymouth Meeting",
+  "Lansdale",
+  "Montgomeryville",
+  "King of Prussia",
+  "Conshohocken",
   "The Main Line",
   "Philadelphia",
 ];

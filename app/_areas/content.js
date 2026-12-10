@@ -97,6 +97,46 @@ export const TOWNS = {
     local:
       "We serve single-suite tenants and whole-building contracts along the Main Line, with a certificate of insurance ready for your landlord or property manager.",
   },
+  lansdale: {
+    name: "Lansdale",
+    zip: "19446",
+    county: "Montgomery County",
+    nearby: ["North Wales", "Hatfield", "Kulpsville", "Montgomeryville", "Upper Gwynedd"],
+    intro:
+      "Lansdale's Main Street shops, professional offices, medical practices, and light industrial sites get dependable, checklist-driven cleaning from Spotless Spaces. We clean after hours on nightly, weekly, or custom schedules, and keep the same crew on your building whenever possible.",
+    local:
+      "Lansdale borders our North Wales base, so walkthroughs are easy to fit in and your account manager is close by if anything needs attention.",
+  },
+  montgomeryville: {
+    name: "Montgomeryville",
+    zip: "18936",
+    county: "Montgomery County",
+    nearby: ["Montgomery Township", "North Wales", "Lansdale", "Colmar", "Chalfont"],
+    intro:
+      "Along the Route 309 and Route 202 corridors, Montgomeryville's retail centers, offices, medical practices, and fitness centers count on Spotless Spaces for consistent commercial cleaning. We work around your business hours so customers and staff always walk into a clean space.",
+    local:
+      "Montgomeryville is a short drive from our North Wales base, and we can cover a single storefront or several units in the same shopping center under one agreement.",
+  },
+  "king-of-prussia": {
+    name: "King of Prussia",
+    zip: "19406",
+    county: "Montgomery County",
+    nearby: ["Upper Merion Township", "Wayne", "Bridgeport", "Conshohocken", "Plymouth Meeting"],
+    intro:
+      "King of Prussia's office parks, medical suites, gyms, and retail spaces get insured, checklist-driven commercial cleaning from Spotless Spaces. We clean after hours or on weekends, follow a written scope for every area, and give you one point of contact for your account.",
+    local:
+      "For King of Prussia tenants and property managers, we can provide a certificate of insurance before we start and name your landlord as additional insured.",
+  },
+  conshohocken: {
+    name: "Conshohocken",
+    zip: "19428",
+    county: "Montgomery County",
+    nearby: ["West Conshohocken", "Plymouth Meeting", "Lafayette Hill", "King of Prussia", "Bala Cynwyd"],
+    intro:
+      "From riverfront office buildings to medical practices, fitness studios, and Fayette Street storefronts, Conshohocken businesses rely on Spotless Spaces for dependable commercial cleaning. We schedule around your hours and keep the same crew on your space whenever possible.",
+    local:
+      "We work with single-suite tenants and whole-floor contracts in Conshohocken, with a certificate of insurance ready for your building manager.",
+  },
 };
 
 // Wording helpers so regions read naturally:
@@ -106,6 +146,6 @@ export const inTown = (t) => `${t.prep || "in"} ${townPlace(t)}`;
 // Short form without ", PA": "in North Wales" / "in Bucks County" / "on the Main Line".
 export const inTownShort = (t) => `${t.prep || "in"} ${t.shortPlace || t.place || t.name}`;
 
-export const TOWN_ORDER = ["north-wales", "ambler", "blue-bell", "horsham", "fort-washington", "plymouth-meeting", "gwynedd", "bucks-county", "main-line"];
+export const TOWN_ORDER = ["north-wales", "ambler", "blue-bell", "horsham", "fort-washington", "plymouth-meeting", "gwynedd", "lansdale", "montgomeryville", "king-of-prussia", "conshohocken", "bucks-county", "main-line"];
 
 export const townSlug = (key) => `commercial-cleaning-${key}-pa`;

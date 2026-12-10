@@ -454,3 +454,18 @@
   .industry-more a{color:var(--sky-600);font-weight:700;text-decoration:underline;}
   .hero-residential{margin:22px 0 28px;max-width:520px;font-size:.95rem;color:rgba(255,255,255,.85);}
   .hero-residential a{color:var(--gold-500);font-weight:800;text-decoration:underline;text-underline-offset:3px;white-space:nowrap;}
+
+  /* Sticky call / walkthrough bar for phones. Leaves room on the right for the chat bubble. */
+  .mobile-cta{display:none;}
+  @media(max-width:768px){
+    .mobile-cta{
+      display:flex;gap:8px;position:fixed;left:12px;right:88px;bottom:14px;z-index:900;
+    }
+    .mobile-cta a{
+      flex:1;text-align:center;padding:13px 10px;border-radius:999px;font-weight:800;font-size:.92rem;
+      text-decoration:none;box-shadow:0 10px 24px -10px rgba(0,30,70,.45);
+    }
+    .mobile-cta-call{background:#fff;color:var(--navy-950);border:1.5px solid var(--navy-950);}
+    .mobile-cta-book{background:var(--gold-500);color:var(--navy-950);flex:1.6 !important;}
+    footer{padding-bottom:84px;}
+  }
