@@ -13,6 +13,11 @@ const INDUSTRIES = [
   { tag: "Automotive", title: "Car Dealerships", text: "Showrooms, customer lounges, service waiting areas, and offices.", href: "/car-dealership-cleaning" },
   { tag: "Industrial", title: "Warehouses & Light Industrial", text: "Break rooms, restrooms, locker rooms, offices, and floors, around your shifts.", href: "/warehouse-cleaning" },
   { tag: "Retail", title: "Retail Stores & Showrooms", text: "Sales floors, fitting rooms, entryways, and glass kept customer-ready.", href: "/retail-cleaning" },
+  { tag: "Property managers", title: "Multi-Tenant & Managed Buildings", text: "Lobbies, corridors, elevators, shared restrooms, and tenant suites under one contract.", href: "/property-management-cleaning" },
+  { tag: "Education", title: "Schools & Private Academies", text: "Classrooms, restrooms, cafeterias, and gyms cleaned after dismissal.", href: "/school-cleaning" },
+  { tag: "Worship", title: "Churches & Places of Worship", text: "Sanctuaries, fellowship halls, classrooms, and restrooms, around your services.", href: "/church-cleaning" },
+  { tag: "Beauty", title: "Salons, Spas & Med Spas", text: "Reception, stations, treatment rooms, and restrooms after your last client.", href: "/salon-spa-cleaning" },
+  { tag: "Veterinary", title: "Veterinary Clinics", text: "Lobbies, exam rooms, restrooms, and floors cleaned after hours.", href: "/veterinary-clinic-cleaning" },
 ];
 
 const INCLUDED = [

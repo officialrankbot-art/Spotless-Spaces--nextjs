@@ -121,6 +121,11 @@ const jsonLd = {
       ["Car dealership cleaning", "/car-dealership-cleaning"],
       ["Warehouse and light industrial cleaning", "/warehouse-cleaning"],
       ["Retail store and showroom cleaning", "/retail-cleaning"],
+      ["Property management and multi-tenant building cleaning", "/property-management-cleaning"],
+      ["School and private academy cleaning", "/school-cleaning"],
+      ["Church and place of worship cleaning", "/church-cleaning"],
+      ["Salon, spa, and med spa cleaning", "/salon-spa-cleaning"],
+      ["Veterinary clinic cleaning", "/veterinary-clinic-cleaning"],
       ["Residential cleaning", "/#residential"],
     ].map(([name, path]) => ({
       "@type": "Offer",
