@@ -26,7 +26,7 @@ export default function Walkthrough() {
                 </div>
                 <div className="qb-row2">
                   <div className="qb-field"><label>Business address</label><input type="text" name="address" id="w-address" placeholder="123 Main St, Ambler, PA"/></div>
-                  <div className="qb-field"><label>Preferred walkthrough date</label><input type="date" name="date" id="w-date"/></div>
+                  <div className="qb-field"><label htmlFor="w-availability">What days &amp; times generally work for a walkthrough?</label><input type="text" name="availability" id="w-availability" placeholder="e.g. Tue or Thu mornings, or weekdays after 3pm"/></div>
                 </div>
                 <div className="qb-row2">
                   <div className="qb-field"><label htmlFor="w-facility">Facility type</label>
@@ -98,7 +98,7 @@ export default function Walkthrough() {
             <div id="walkthrough-confirm" style={{display: 'none', textAlign: 'center', padding: '20px 0'}}>
               <div className="confirm-check"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><path d="M20 6L9 17l-5-5"/></svg></div>
               <h3>Thanks<span id="walkthrough-confirm-name"></span>! Your request is in.</h3>
-              <p style={{color: 'var(--slate)', maxWidth: '400px', margin: '0 auto'}}>A Spotless Spaces coordinator will reach out within 1–2 business days to schedule your walkthrough.</p>
+              <p style={{color: 'var(--slate)', maxWidth: '400px', margin: '0 auto'}}>We’ll reach out within 1–2 business days to confirm a walkthrough time that works for you.</p>
             </div>
           </div>
           <p style={{textAlign: 'center', fontSize: '.92rem', color: 'var(--slate)', margin: '18px 0 0'}}>
